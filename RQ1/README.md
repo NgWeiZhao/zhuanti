@@ -335,9 +335,6 @@ python src/process.py
 | `GroundTruth` | 標準答案 |
 | `Result` | `正確` / `錯誤` |
 
-## 完整報告
-
-完整的研究背景、方法與討論請參閱 [`docs/伺服器健康監控與自動預警系統之研究.docx`](docs/伺服器健康監控與自動預警系統之研究.docx)。
 
 ## 資料來源
 
